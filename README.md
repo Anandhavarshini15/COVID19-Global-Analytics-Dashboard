@@ -29,7 +29,7 @@ recoveries and trends across countries.
 5. 93.54% of outcomes were Recoveries
 6. Cases peaked in July 2020
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 - Microsoft Power BI Desktop
 - DAX (7 Measures)
 - Power Query
